@@ -37,7 +37,7 @@ No prior programming or electronics experience is needed.
 | --- | --- | --- |
 | 1 | Getting Started with BlocklyProp Solo | Foundations |
 | 2 | Programming Basics with Blockly | Foundations |
-| 3 | Temperature Converter & Password Evaluator | Foundations |
+| 3 | Temperature Converter & Loop Practice | Foundations |
 | 4 | Temperature & Humidity Sensor | Sensing |
 | 5 | Laser Ping Sensor, Speaker & LED | Sensing |
 | 6 | PAR & Soil Moisture Sensors | Sensing |

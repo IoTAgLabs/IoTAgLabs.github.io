@@ -60,7 +60,7 @@ These components can be used in any lab without importing them:
 | FitStudio | `<FitStudio mode="calibration" />` (`accuracy`, `calibration`) |
 | DashboardDemo | `<DashboardDemo />` |
 | TempConverter | `<TempConverter />` or `<TempConverter raw />` |
-| OddEvenTester, PasswordSim | `<OddEvenTester />`, `<PasswordSim />` |
+| OddEvenTester, RangeLoopSim | `<OddEvenTester />`, `<RangeLoopSim />` |
 
 Put images in `src/assets/images/learning-modules/<Lab>/` and reference them with a relative Markdown path. They are optimized automatically.
 

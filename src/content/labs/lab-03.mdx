@@ -1,8 +1,8 @@
 ---
-title: Temperature Converter & Password Evaluator
+title: Temperature Converter & Loop Practice
 number: '3'
 order: 3
-summary: Level up your logic with two classic programs. One converts between Fahrenheit and Celsius, the other locks out a user after three wrong passwords.
+summary: Level up your logic with two classic programs. One converts between Fahrenheit and Celsius, the other repeats a check and stops early when a temperature is in range.
 track: Foundations
 duration: ~2.5 hours
 level: Beginner
@@ -25,10 +25,10 @@ quiz:
     options: ['It isn’t; they are equal', 'Without parentheses, multiplication happens before subtraction', 'BlocklyProp ignores parentheses', 'Only the second one works with integers']
     answer: 1
     explain: Order of operations! Always group the subtraction in parentheses (or nested blocks).
-  - q: In the password evaluator, what should happen when the user enters the correct password on the first try?
-    options: ['Keep looping until 3 attempts are used', 'Break out of the loop immediately', 'Lock the account', 'Reset the attempt counter to 3']
+  - q: In the range check, what should happen when the first temperature is already inside 18 to 26 °C?
+    options: ['Keep looping until 3 attempts are used', 'Break out of the loop immediately', 'Ask for two more temperatures', 'Reset the attempt counter to 3']
     answer: 1
-    explain: There is no need for another attempt, so exit the loop as soon as the password matches.
+    explain: There is no need for another attempt, so exit the loop as soon as the temperature is in range.
 ---
 
 ## Assignment 1: Temperature converter
@@ -65,37 +65,38 @@ Save it as `Lab3_YourInitials_temp_converter` (e.g. `Lab3_AM_temp_converter`).
 
 ![Temperature conversion example in Blockly](../../assets/images/learning-modules/Lab_3/image3.png)
 
-## Assignment 2: Password evaluator
+## Assignment 2: Temperature range check
 
 Create a script that:
 
-- Defines a password (e.g. `IoT4Ag!`),
-- Prompts the user to enter the password,
-- Prints *"the password is correct"* if it matches,
-- Otherwise prints *"the password is incorrect"* and gives the user another chance,
-- After **three** incorrect attempts, prints that the account is locked and allows no more tries.
+- Sets a safe range, for example `18` to `26` °C,
+- Prompts the user to enter a temperature,
+- Prints *"the temperature is in range"* if it is inside that range,
+- Otherwise prints *"the temperature is out of range"* and gives the user another chance,
+- After **three** attempts, prints that the check is finished and allows no more tries,
+- Stops early, with **break**, as soon as a temperature is in range.
 
-Save it as `Lab3_YourInitials_pass` (e.g. `Lab3_AM_pass`).
+Save it as `Lab3_YourInitials_range` (e.g. `Lab3_AM_range`).
 
-<PasswordSim />
+<RangeLoopSim />
 
 ### Program structure
 
-- **Main block:** set the password (e.g. `my_pass = "IoT4Ag!"`), call your evaluator function, and add comments as needed.
-- **Your function:** prompts for a password, compares it to the stored password and prints an appropriate message.
+- **Main block:** set the low and high limits, call your checking function, and add comments as needed.
+- **Your function:** prompts for a temperature, compares it with the safe range, and prints an appropriate message.
 
 ### Hints
 
 <Callout type="tip">
-- Do the evaluation inside a **repeat 3 times** loop.
-- If the password is correct, **break** out of the loop because no more attempts are needed.
-- Keep track of attempts with a counter that starts at `0` *before* the loop and increments by one on each try. When it reaches the threshold (3), print a lock message and stop.
+- Do the check inside a **repeat 3 times** loop.
+- If the temperature is in range, **break** out of the loop because no more attempts are needed.
+- Keep track of attempts with a counter that starts at `0` *before* the loop and increments by one on each try. When it reaches the threshold (3), print a stop message and end.
 </Callout>
 
 <Callout type="deliverable">
 Both programs saved as `.svg` files:
 - `Lab3_YourInitials_temp_converter.svg`
-- `Lab3_YourInitials_pass.svg`
+- `Lab3_YourInitials_range.svg`
 </Callout>
 
 ## Useful resources

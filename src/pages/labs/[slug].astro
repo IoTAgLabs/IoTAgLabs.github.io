@@ -7,7 +7,7 @@ import Callout from '../../components/mdx/Callout.astro';
 import Steps from '../../components/mdx/Steps.astro';
 import OddEvenTester from '../../components/widgets/OddEvenTester.astro';
 import TempConverter from '../../components/widgets/TempConverter.astro';
-import PasswordSim from '../../components/widgets/PasswordSim.astro';
+import RangeLoopSim from '../../components/widgets/RangeLoopSim.astro';
 import SensorSim from '../../components/widgets/SensorSim.astro';
 import FitStudio from '../../components/widgets/FitStudio.astro';
 import DashboardDemo from '../../components/widgets/DashboardDemo.astro';
@@ -37,7 +37,7 @@ const track = TRACKS[d.track];
 const toc = headings.filter((h) => h.depth === 2);
 if (d.quiz.length) toc.push({ depth: 2, slug: 'check-your-understanding', text: 'Check your understanding' });
 
-const components = { Callout, Steps, OddEvenTester, TempConverter, PasswordSim, SensorSim, FitStudio, DashboardDemo };
+const components = { Callout, Steps, OddEvenTester, TempConverter, RangeLoopSim, SensorSim, FitStudio, DashboardDemo };
 ---
 
 <BaseLayout title={`Lab ${d.number}: ${d.title}`} description={d.summary}>
@@ -116,7 +116,7 @@ const components = { Callout, Steps, OddEvenTester, TempConverter, PasswordSim, 
       <section class="complete-card" data-complete-card>
         <div>
           <h2>Finished this lab?</h2>
-          <p class="muted">Mark it complete to track your progress through the course. Your progress is saved in this browser.</p>
+          <p class="muted">Mark it complete to track your progress. There is no account and no password. Progress is saved in this browser.</p>
         </div>
         <button class="btn btn-primary complete-btn" type="button" data-complete={lab.id}>
           <Icon name="circle-check" size={18} />
