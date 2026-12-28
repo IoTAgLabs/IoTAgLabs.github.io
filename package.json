@@ -3,7 +3,7 @@
   "type": "module",
   "version": "2.0.0",
   "private": true,
-  "description": "IoT4Ag — an open, hands-on course on the Internet of Things for agriculture, from UC Davis Biological & Agricultural Engineering.",
+  "description": "IoTAgLabs — an open, hands-on course on the Internet of Things for agriculture, from UC Davis Biological & Agricultural Engineering.",
   "scripts": {
     "start": "astro dev --port 4000",
     "dev": "astro dev --port 4000",

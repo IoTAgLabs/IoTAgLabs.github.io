@@ -1,6 +1,6 @@
-# Contributing to IoT4Ag
+# Contributing to IoTAgLabs
 
-Thanks for helping improve IoT4Ag! Typo fixes, clearer instructions, new simulators and whole new labs are all welcome.
+Thanks for helping improve IoTAgLabs! Typo fixes, clearer instructions, new simulators and whole new labs are all welcome.
 
 ## Quick fixes
 

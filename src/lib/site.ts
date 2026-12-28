@@ -1,8 +1,8 @@
 export const SITE = {
-  name: 'IoT4Ag',
+  name: 'IoTAgLabs',
   tagline: 'Learn the Internet of Things by building smart agriculture systems',
   description:
-    'A free, hands-on course on the Internet of Things for agriculture. Program a microcontroller, read real sensors, drive actuators and build a smart plant pot, step by step.',
+    'A free, hands-on course on the Internet of Things for agriculture, released under the MIT License for educational use. Program a microcontroller, read real sensors, drive actuators and build a smart plant pot, step by step.',
   org: 'UC Davis · Biological & Agricultural Engineering',
   repo: 'https://github.com/IoT4Ag/IoT4Ag.github.io',
   lab: 'https://github.com/UCDavis-AgTech-Lab',

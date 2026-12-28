@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="src/assets/images/logos/Home_Page_Logo.png" alt="IoT4Ag logo" width="96" />
+<img src="src/assets/images/logos/Home_Page_Logo.png" alt="IoTAgLabs logo" width="96" />
 
-# IoT4Ag · UC Davis
+# IoTAgLabs · UC Davis
 
 **Learn the Internet of Things by building smart agriculture systems.**
 
@@ -17,7 +17,7 @@
 
 ---
 
-IoT4Ag is a free, hands-on and interactive set of labs on the Internet of Things for agriculture and the environment, from UC Davis Biological & Agricultural Engineering. Learners go from their first visual program on a Parallax Propeller Activity Board WX to a self-regulating smart pot that senses temperature, humidity, light and soil moisture and drives a fan, window, grow lamp and pump.
+IoTAgLabs is a free, hands-on and interactive set of labs on the Internet of Things for agriculture and the environment, from UC Davis Biological & Agricultural Engineering. Learners go from their first visual program on a Parallax Propeller Activity Board WX to a self-regulating smart pot that senses temperature, humidity, light and soil moisture and drives a fan, window, grow lamp and pump.
 
 No prior programming or electronics experience is needed.
 
@@ -91,4 +91,4 @@ Found a typo or have an idea for a lab or simulator? See [CONTRIBUTING.md](CONTR
 
 ## License
 
-[MIT](LICENSE). Hardware names and BlocklyProp are trademarks of Parallax Inc.
+[MIT](LICENSE). The labs, hardware notes and website source are free for educational use. Hardware names and BlocklyProp are trademarks of Parallax Inc.
