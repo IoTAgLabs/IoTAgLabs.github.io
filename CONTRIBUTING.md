@@ -11,8 +11,8 @@ For a small text change, open the file on GitHub, click the pencil icon and subm
 Requires Node.js 22.12 or newer (see `.nvmrc`).
 
 ```bash
-git clone https://github.com/IoT4Ag/IoT4Ag.github.io.git
-cd IoT4Ag.github.io
+git clone https://github.com/IoTAgLabs/IoTAgLabs.github.io.git
+cd IoTAgLabs.github.io
 npm install
 npm start            # http://localhost:4000/
 ```
@@ -72,4 +72,4 @@ Put images in `src/assets/images/learning-modules/<Lab>/` and reference them wit
 
 ## Deployment
 
-Every push to `main` is built and published to <https://iot4ag.github.io/> by GitHub Actions.
+Every push to `main` is built and published to <https://iotaglabs.github.io/> by GitHub Actions.

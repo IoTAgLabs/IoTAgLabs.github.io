@@ -7,7 +7,7 @@ body:
     attributes:
       label: Page
       description: Link to the page (and section, if possible)
-      placeholder: https://iot4ag.github.io/labs/lab-04#...
+      placeholder: https://iotaglabs.github.io/labs/lab-04#...
     validations:
       required: true
   - type: textarea

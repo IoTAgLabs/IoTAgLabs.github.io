@@ -4,7 +4,7 @@ import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
-  site: 'https://iot4ag.github.io',
+  site: 'https://iotaglabs.github.io',
   trailingSlash: 'ignore',
   integrations: [mdx({ gfm: true }), sitemap()],
   server: { port: 4000 },

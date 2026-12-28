@@ -6,12 +6,12 @@
 
 **Learn the Internet of Things by building smart agriculture systems.**
 
-[![Live site](https://img.shields.io/badge/site-iot4ag.github.io-022851?logo=githubpages&logoColor=FFBF00)](https://iot4ag.github.io/)
-[![Deploy](https://github.com/IoT4Ag/IoT4Ag.github.io/actions/workflows/deploy.yml/badge.svg)](https://github.com/IoT4Ag/IoT4Ag.github.io/actions/workflows/deploy.yml)
+[![Live site](https://img.shields.io/badge/site-iotaglabs.github.io-022851?logo=githubpages&logoColor=FFBF00)](https://iotaglabs.github.io/)
+[![Deploy](https://github.com/IoTAgLabs/IoTAgLabs.github.io/actions/workflows/deploy.yml/badge.svg)](https://github.com/IoTAgLabs/IoTAgLabs.github.io/actions/workflows/deploy.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-FFBF00)](LICENSE)
 [![Built with Astro](https://img.shields.io/badge/built%20with-Astro-BC52EE?logo=astro&logoColor=white)](https://astro.build)
 
-[**Open the site →**](https://iot4ag.github.io/)
+[**Open the site →**](https://iotaglabs.github.io/)
 
 </div>
 
@@ -52,8 +52,8 @@ No prior programming or electronics experience is needed.
 Requires Node.js 22.12 or newer.
 
 ```bash
-git clone https://github.com/IoT4Ag/IoT4Ag.github.io.git
-cd IoT4Ag.github.io
+git clone https://github.com/IoTAgLabs/IoTAgLabs.github.io.git
+cd IoTAgLabs.github.io
 npm install
 npm start          # http://localhost:4000/
 ```
@@ -82,7 +82,7 @@ Built with [Astro](https://astro.build), TypeScript and MDX, styled with plain C
 
 ## Contributing
 
-Found a typo or have an idea for a lab or simulator? See [CONTRIBUTING.md](CONTRIBUTING.md), or [open an issue](https://github.com/IoT4Ag/IoT4Ag.github.io/issues/new/choose).
+Found a typo or have an idea for a lab or simulator? See [CONTRIBUTING.md](CONTRIBUTING.md), or [open an issue](https://github.com/IoTAgLabs/IoTAgLabs.github.io/issues/new/choose).
 
 ## Team
 

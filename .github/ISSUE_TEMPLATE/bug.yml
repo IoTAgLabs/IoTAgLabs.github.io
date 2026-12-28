@@ -6,7 +6,7 @@ body:
     id: page
     attributes:
       label: Page
-      placeholder: https://iot4ag.github.io/playground
+      placeholder: https://iotaglabs.github.io/playground
     validations:
       required: true
   - type: textarea

@@ -4,7 +4,7 @@ export const SITE = {
   description:
     'A free, hands-on course on the Internet of Things for agriculture, released under the MIT License for educational use. Program a microcontroller, read real sensors, drive actuators and build a smart plant pot, step by step.',
   org: 'UC Davis · Biological & Agricultural Engineering',
-  repo: 'https://github.com/IoT4Ag/IoT4Ag.github.io',
+  repo: 'https://github.com/IoTAgLabs/IoTAgLabs.github.io',
   lab: 'https://github.com/UCDavis-AgTech-Lab',
 };
 
